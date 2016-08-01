@@ -1,5 +1,7 @@
 Welcome to the 7dyk-api wiki!
 
+
+//teacher 排序
 访问：/admin/v1/teachers?number=5&&page=1&&field=answer_income&&order=desc&&searchfield=prize&&search=0.5
 
 number:每页显示老师数目
