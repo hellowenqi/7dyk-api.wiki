@@ -92,20 +92,20 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
               "number":1,
               "total":1,
               "datas"：[
-{
-"listener_number":17,
-"question_prize":0,
-"answer_number":11,
-"answer_income":197,
-"teacher_id":24,
-"answer_number_virtual":0,
-"listen_number_virtual":0,
-"question_prize_virtual":0,
-"teacher_wechat":"秋泽",
-"teacher_company":"北京邮电大学"
-}
-                      ]
-              }
+                 {
+                     "listener_number":17,
+                     "question_prize":0,
+                     "answer_number":11,
+                     "answer_income":197,
+                     "teacher_id":24,
+                     "answer_number_virtual":0,
+                     "listen_number_virtual":0,
+                     "question_prize_virtual":0,
+                     "teacher_wechat":"秋泽",
+                     "teacher_company":"北京邮电大学"
+                 }
+              ]
+          }
 }
 
 ```
