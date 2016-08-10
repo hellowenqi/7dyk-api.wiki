@@ -77,7 +77,6 @@ GET ``admin/v1/teachers``
 ---- |---- | ---- | ----|
 page | true | int | 起始页 |
 number| true | int | 每页包含的数目 |
-is_answered | true | boolean | 是否是被回答的问题
 field | false | String | 与sort同时使用，排序名称，可选项：listener_number、 question_prize、answer_number、answer_income、teacher_id、answer_number_virtual、question_prize_virtual、question_prize
 sort | false | String | 与field同时使用，升序（“asc”）、降续（‘desc’）
 search | false | String | 搜索的内容（对导师姓名进行搜索）
