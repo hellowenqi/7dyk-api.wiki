@@ -1,3 +1,11 @@
+# 目录
+* [获取问题列表](#获取问题列表)
+* [修改问题](#修改问题)
+* [获取导师列表](#获取导师列表)
+* [修改导师](#修改导师)
+
+------
+
 ##获取问题列表
 GET ``admin/v1/question``
 ###参数
@@ -44,7 +52,7 @@ admin/v1/question?page=1&number=1&is_answered=true&field=question_id&order=asc
     }
 }
 ```
-
+------
 
 ##修改问题
 POST ``admin/v1/question/questionModify``
@@ -56,3 +64,4 @@ order| false | int | 顺序 |
 answer_like_virtual | false | int | 回答点赞数 |
 answer_listen_virtual | false | int | 回答收听数 |
 
+------
