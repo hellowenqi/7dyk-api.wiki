@@ -124,6 +124,6 @@ GET admin/v1/login/code
 
 ###得到验证码内容
 Session::get('milkcaptcha')
-验证过程：$input=Input::all()；$input['code']==get('milkcaptcha')；
+###验证过程示例：$input=Input::all()；$input['code']==get('milkcaptcha')；
 
 ------
