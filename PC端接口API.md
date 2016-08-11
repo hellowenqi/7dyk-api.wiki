@@ -112,13 +112,18 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
 ------
 ##刷新验证码
 
-###请求示例
-admin/v1/login/code
-###Form表单示例
+###请求验证码
+GET admin/v1/login/code
+###Form表单内容示例:POST
 ```
 
 <input type="text" class="code" name="code"/>
 <img src="{{url('admin/v1/login/code')}}" alt="" onclick="this.src='{{url('admin/v1/login/code}}?'+Math.random()">
 
 ```
+
+###得到验证码内容
+Session::get('milkcaptcha')
+验证过程：$input=Input::all()；$input['code']==get('milkcaptcha')；
+
 ------
