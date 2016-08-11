@@ -111,8 +111,6 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
 ```
 ------
 
-
-------
 ##修改导师
 ```
 POST admin/v1/teachers/teacherModify
@@ -125,6 +123,7 @@ question_prize_virtual | false | int | 导师问题价格（身价）|
 answer_number_virtual | false | int | 回答数 虚拟 |
 order | false | int | 顺序 |
 
+------
 ##刷新验证码
 
 ###请求验证码
