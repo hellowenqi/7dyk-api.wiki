@@ -123,7 +123,7 @@ teacher_id | true | int | 导师Id |
 listen_number_virtual | false | int | 偷听数虚拟 |
 question_prize_virtual | false | int | 导师问题价格（身价）|
 answer_number_virtual | false | int | 回答数 虚拟 |
-
+order | false | int | 顺序 |
 
 ##刷新验证码
 
