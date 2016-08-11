@@ -115,10 +115,10 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
 ###请求示例
 admin/v1/login/code
 ###Form表单示例
-
+```
 
 <input type="text" class="code" name="code"/>
 <img src="{{url('admin/v1/login/code')}}" alt="" onclick="this.src='{{url('admin/v1/login/code}}?'+Math.random()">
 
-
+```
 ------
