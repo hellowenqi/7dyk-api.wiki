@@ -124,21 +124,20 @@ answer_number_virtual | false | int | 回答数 虚拟 |
 order | false | int | 顺序 |
 
 ------
-##刷新验证码
+##登录
+```
+POST admin/v1/login/
+```
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+username | true | string | 用户名 |
+password | true | string | 密码，需要password = md5(password) |
+captcha | true | string | 验证码 |
 
-###请求验证码
+##刷新请求验证码
 GET admin/v1/login/code
-###Form表单内容示例:POST
 ```
-
 <input type="text" class="code" name="code"/>
-<img src="{{url('admin/v1/login/code')}}" alt="" onclick="this.src='{{url('admin/v1/login/code}}?'+Math.random()">
+<img src="admin/v1/login/code" alt="" onclick="this.src='admin/v1/login/code?'+Math.random()">
 
 ```
-
-###得到验证码内容
-Session::get('milkcaptcha')
-###验证过程示例
-$input=Input::all()；$input['code']==get('milkcaptcha')；
-
-------
