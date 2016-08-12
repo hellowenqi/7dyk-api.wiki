@@ -133,11 +133,11 @@ POST admin/v1/login/
 username | true | string | 用户名 |
 password | true | string | 密码，需要password = md5(password) |
 captcha | true | string | 验证码 |
-
+------
 ##刷新请求验证码
 GET admin/v1/login/code
 ```
-<input type="text" class="code" name="code"/>
 <img src="admin/v1/login/code" alt="" onclick="this.src='admin/v1/login/code?'+Math.random()">
 
 ```
+------
