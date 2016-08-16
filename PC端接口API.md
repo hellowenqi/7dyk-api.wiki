@@ -118,7 +118,7 @@ GET ``admin/v1/user``
 ---- |---- | ---- | ----|
 page | true | int | 起始页 |
 number| true | int | 每页包含的数目 |
-search | false | String | 搜索的内容（对导师姓名进行搜索）
+search | false | String | 搜索的内容（对用户昵称搜索）
 ###请求示例
 admin/v1/teachers?number=1&page=1&search=秋
 ------
