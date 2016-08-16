@@ -2,6 +2,7 @@
 * [获取问题列表](#获取问题列表)
 * [修改问题](#修改问题)
 * [获取导师列表](#获取导师列表)
+* [获取用户列表](#获取用户列表)
 * [修改导师](#修改导师)
 * [登录](#登录)
 * [刷新验证码](#刷新验证码)
@@ -109,6 +110,17 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
 
 
 ```
+------
+##获取用户列表
+GET ``admin/v1/user``
+###参数
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+page | true | int | 起始页 |
+number| true | int | 每页包含的数目 |
+search | false | String | 搜索的内容（对导师姓名进行搜索）
+###请求示例
+admin/v1/teachers?number=1&page=1&search=秋
 ------
 
 ##修改导师
