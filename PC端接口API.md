@@ -12,6 +12,7 @@
   * [添加热门关键字](#添加热门关键字)
   * [修改热门关键字](#修改热门关键字)
   * [删除热门关键字](#删除热门关键字)
+
 ------
 
 ##获取问题列表
@@ -213,9 +214,27 @@ GET admin/v1/hot
 
 ## 增加热门关键字
 ```
-POST admin/v1/add
+POST admin/v1/hot/add
 ```
 名称 | 必选 | 类型 | 说明|
 ---- |---- | ---- | ----|
 category | true | int| 类别 1热点问题 2导师 |
 search| true | string | 关键字 |
+
+## 修改热门关键字
+```
+POST admin/v1/hot/update
+```
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+id | true | int | 主键id | 
+category | true | int| 类别 1热点问题 2导师 |
+search| true | string | 关键字 |
+
+## 删除热门关键字
+```
+POST admin/v1/hot/delete
+```
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+id | true | int | 主键id | 
