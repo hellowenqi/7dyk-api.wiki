@@ -16,7 +16,7 @@ GET ``api/v1/history``
 ------
 ## 删除历史记录
 单条删除或批量删除
-GET ``api/v1/history``
+POST ``api/v1/history``
 ### 参数
 |名称 | 必选 | 类型 | 说明|
 |---- |---- | ---- | ----|
