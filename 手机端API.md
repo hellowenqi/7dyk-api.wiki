@@ -24,6 +24,6 @@ POST ``api/v1/history/delete``
 | id | false | int | 历史记录的id， 如果设置为空，删除该用户所有历史记录 |
 
 ## 热门关键词
-POST ``api/v1/hot``
+GET ``api/v1/hot``
 ### 参数
 无
