@@ -24,9 +24,9 @@ is_answered | true | boolean | 是否是被回答的问题
 field | false | String | 与sort同时使用，排序名称，可选项：answer_listen、 answer_listen_virtual、answer_like、answer_like_virtual、weight、question_id、question_prize、 question_time、 teacher_id、user_id
 sort | false | String | 与field同时使用，升序（“asc”）、降续（‘desc’）
 search | false | String | 搜索的内容（对问题内容搜索）
-###请求示例
+### 请求示例
 admin/v1/question?page=1&number=1&is_answered=true&field=question_id&order=asc
-###结果示例
+### 结果示例
 ```
 {
   "errCode": 0,
@@ -171,6 +171,7 @@ user_id | false | int | 用户id， 设置了该参数查询该用户的历史�
 ------
 ### 返回结果
 > ``deleted_at`` 如果有值，则是已经被用户删除的
+
 ```
 {
   "errCode": 0,
