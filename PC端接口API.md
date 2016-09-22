@@ -19,9 +19,9 @@
 
 ------
 
-##获取问题列表
+## 获取问题列表
 GET ``admin/v1/question``
-###参数
+### 参数
 名称 | 必选 | 类型 | 说明|
 ---- |---- | ---- | ----|
 page | true | int | 起始页 |
@@ -67,7 +67,7 @@ admin/v1/question?page=1&number=1&is_answered=true&field=question_id&order=asc
 ```
 ------
 
-##修改问题
+## 修改问题
 POST ``admin/v1/question/questionModify``
 ###参数
 名称 | 必选 | 类型 | 说明|
@@ -77,13 +77,6 @@ order| false | int | 顺序 |
 answer_like_virtual | false | int | 回答点赞数 |
 answer_listen_virtual | false | int | 回答收听数 |
 
-------
-
-
-
-
-
-```
 ------
 ## 用户
 ## 获取用户列表
@@ -162,6 +155,7 @@ POST admin/v1/teachers/deleteTeacher
 名称 | 必选 | 类型 | 说明|
 ---- |---- | ---- | ----|
 id | true | int | user_id |
+
 
 ##登录
 ```
