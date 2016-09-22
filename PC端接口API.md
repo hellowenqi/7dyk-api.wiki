@@ -88,13 +88,13 @@ answer_listen_virtual | false | int | 回答收听数 |
 ## 用户
 ## 获取用户列表
 GET ``admin/v1/user``
-###参数
+### 参数
 名称 | 必选 | 类型 | 说明|
 ---- |---- | ---- | ----|
 page | true | int | 起始页 |
 number| true | int | 每页包含的数目 |
 search | false | String | 搜索的内容（对用户昵称搜索）
-###请求示例
+### 请求示例
 admin/v1/teachers?number=1&page=1&search=秋
 ------
 ## 用户详情
@@ -107,7 +107,7 @@ id | true | int | 用户id |
 ## 导师
 ## 获取导师列表
 GET ``admin/v1/teachers``
-###参数
+### 参数
 名称 | 必选 | 类型 | 说明|
 ---- |---- | ---- | ----|
 page | true | int | 起始页 |
@@ -115,9 +115,9 @@ number| true | int | 每页包含的数目 |
 field | false | String | 与sort同时使用，排序名称，可选项：listener_number、 question_prize、answer_number、answer_income、teacher_id、answer_number_virtual、question_prize_virtual、question_prize
 sort | false | String | 与field同时使用，升序（“asc”）、降续（‘desc’）
 search | false | String | 搜索的内容（对导师姓名进行搜索）
-###请求示例
+### 请求示例
 admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋泽
-###结果示例
+### 结果示例
 ```
 {
      "errCode":0,
@@ -143,7 +143,7 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
 }
 
 
-##修改导师
+## 修改导师
 ```
 POST admin/v1/teachers/teacherModify
 ```
