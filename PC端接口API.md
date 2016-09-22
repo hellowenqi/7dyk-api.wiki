@@ -1,11 +1,13 @@
 # 目录
 * [获取问题列表](#获取问题列表)
 * [修改问题](#修改问题)
-* [获取导师列表](#获取导师列表)
 * [用户](#用户)
   * [获取用户列表](#获取用户列表)
   * [用户详情](#用户详情)
-* [修改导师](#修改导师)
+* [导师](#导师)
+  * [获取导师列表](#获取导师列表)
+  * [修改导师](#修改导师)
+  * [删除导师](#删除导师)
 * [登录](#登录)
 * [刷新验证码](#刷新验证码)
 * [历史记录](#历史记录)
@@ -79,7 +81,31 @@ answer_listen_virtual | false | int | 回答收听数 |
 
 
 
-##获取导师列表
+
+
+```
+------
+## 用户
+## 获取用户列表
+GET ``admin/v1/user``
+###参数
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+page | true | int | 起始页 |
+number| true | int | 每页包含的数目 |
+search | false | String | 搜索的内容（对用户昵称搜索）
+###请求示例
+admin/v1/teachers?number=1&page=1&search=秋
+------
+## 用户详情
+```
+GET admin/v1/user/userInfo
+```
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+id | true | int | 用户id |
+## 导师
+## 获取导师列表
 GET ``admin/v1/teachers``
 ###参数
 名称 | 必选 | 类型 | 说明|
@@ -117,29 +143,6 @@ admin/v1/teachers?number=1&&page=1&&field=listener_number&&order=asc&&search=秋
 }
 
 
-```
-------
-## 用户
-## 获取用户列表
-GET ``admin/v1/user``
-###参数
-名称 | 必选 | 类型 | 说明|
----- |---- | ---- | ----|
-page | true | int | 起始页 |
-number| true | int | 每页包含的数目 |
-search | false | String | 搜索的内容（对用户昵称搜索）
-###请求示例
-admin/v1/teachers?number=1&page=1&search=秋
-------
-## 用户详情
-```
-GET admin/v1/user/userInfo
-```
-名称 | 必选 | 类型 | 说明|
----- |---- | ---- | ----|
-id | true | int | 用户id |
-
-
 ##修改导师
 ```
 POST admin/v1/teachers/teacherModify
@@ -151,8 +154,15 @@ listen_number_virtual | false | int | 偷听数虚拟 |
 question_prize_virtual | false | int | 导师问题价格（身价）|
 answer_number_virtual | false | int | 回答数 虚拟 |
 order | false | int | 顺序 |
-
 ------
+## 删除导师
+```
+POST admin/v1/teachers/deleteTeacher
+```
+名称 | 必选 | 类型 | 说明|
+---- |---- | ---- | ----|
+id | true | int | user_id |
+
 ##登录
 ```
 POST admin/v1/login/
